@@ -8,7 +8,7 @@ const Navbar = () => {
         <NavLink to="/" className="hover:text-blue-600">Home</NavLink>
       </li>
       <li>
-        <NavLink to="/bills" className="hover:text-blue-600">PayBills</NavLink>
+        <NavLink to="/bills" className="hover:text-blue-600">Pay Bill</NavLink>
       </li>
       <li>
         <NavLink to="/profile" className="hover:text-blue-600">My Profile</NavLink>

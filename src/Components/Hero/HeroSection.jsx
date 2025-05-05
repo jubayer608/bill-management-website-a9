@@ -17,7 +17,7 @@ const fadeIn = {
 
 const HeroSection = () => {
   return (
-    <section className="py-10  bg-amber-50">
+    <section className="py-10  bg-gray-50">
       <motion.div
         className="text-center mb-6"
         initial="hidden"

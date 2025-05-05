@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Footer = () => {
   return (
@@ -20,10 +20,10 @@ const Footer = () => {
         <div>
           <h4 className="text-lg font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm">
-            <li><Link to="/" className="hover:text-blue-600">Home</Link></li>
-            <li><Link to="/bills" className="hover:text-blue-600">Bills</Link></li>
-            <li><Link to="/profile" className="hover:text-blue-600">Profile</Link></li>
-            <li><Link to="/contact" className="hover:text-blue-600">Contact Us</Link></li>
+            <li><NavLink to="/" className="hover:text-blue-600 p-2">Home</NavLink></li>
+            <li><NavLink to="/bills" className="hover:text-blue-600 p-2"> Pay Bill</NavLink></li>
+            <li><NavLink to="/profile" className="hover:text-blue-600 p-2">My Profile</NavLink></li>
+            
           </ul>
         </div>
 
@@ -31,7 +31,7 @@ const Footer = () => {
         <div>
           <h4 className="text-lg font-semibold mb-3">Contact</h4>
           <p className="text-sm mb-2">Email: support@amarbill.com</p>
-          <p className="text-sm mb-2">Phone: +880 1234 567 890</p>
+          <p className="text-sm mb-2">Phone: +880 1784 355 059</p>
           <div className="flex space-x-4 mt-3">
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-blue-500">
               <i className="fab fa-facebook-f"></i> Facebook
