@@ -1,0 +1,23 @@
+[
+    {
+      "id": 1,
+      "title": "Account Security",
+      "description": "We ensure your transactions are secure with top-level encryption and real-time monitoring."
+    },
+    {
+      "id": 2,
+      "title": "24/7 Support",
+      "description": "Our customer support team is available around the clock to assist you with any queries."
+    },
+    {
+      "id": 3,
+      "title": "Easy Statements",
+      "description": "Download and view your payment history and billing statements anytime you need."
+    },
+    {
+      "id": 4,
+      "title": "Multi-Payment Options",
+      "description": "Choose from multiple payment methods including bKash, Nagad, Rocket, and bank cards."
+    }
+  ]
+  

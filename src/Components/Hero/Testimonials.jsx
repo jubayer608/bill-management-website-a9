@@ -1,25 +1,12 @@
-import React from 'react';
+import React, { use } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import { motion } from 'framer-motion';
 import 'swiper/css';
-
-const testimonials = [
-  {
-    name: 'Rahim Uddin',
-    feedback: 'AmarBill made my life so easy! I can pay all my utility bills from home with just a few clicks.',
-  },
-  {
-    name: 'Salma Akter',
-    feedback: 'Super fast and secure payments. The support team is also very responsive!',
-  },
-  {
-    name: 'Tanvir Hasan',
-    feedback: 'Finally, a single platform to handle all my payments without visiting multiple websites.',
-  },
-];
+const testimonialsPromise=fetch("/testimonials.json").then(res=>res.json())
 
 const Testimonials = () => {
+    const testimonials = use(testimonialsPromise)
   return (
     <section className="py-16 bg-gradient-to-r from-indigo-50 to-white">
       <div className="max-w-5xl mx-auto text-center mb-10">
@@ -49,7 +36,7 @@ const Testimonials = () => {
         autoplay={{ delay: 4000, disableOnInteraction: false }}
         className="max-w-3xl mx-auto px-6"
       >
-        {testimonials.map((item, index) => (
+        {testimonials.map((item,index) => (
           <SwiperSlide key={index}>
             <motion.div
               className="bg-white shadow-xl rounded-lg p-8 text-center"

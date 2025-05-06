@@ -1,21 +1,23 @@
-import React from 'react';
+import React, { use } from 'react';
 import { motion } from 'framer-motion';
 
-const organizations = [
-  { name: 'DESCO', logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAgJooRq9VAde9Nc87lEssOjcTQ2g61R5eig&s' },
-  { name: 'NESCO', logo: '/logos/nesco.png' },
-  { name: 'WASA', logo: '/logos/wasa.png' },
-  { name: 'TITAS', logo: '/logos/titas.png' },
-  { name: 'BTCL', logo: '/logos/btcl.png' },
-  { name: 'Grameenphone', logo: '/logos/gp.png' },
-];
+// const organizations = [
+//   { name: 'DESCO', logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAgJooRq9VAde9Nc87lEssOjcTQ2g61R5eig&s' },
+//   { name: 'NESCO', logo: '/logos/nesco.png' },
+//   { name: 'WASA', logo: '/logos/wasa.png' },
+//   { name: 'TITAS', logo: '/logos/titas.png' },
+//   { name: 'BTCL', logo: '/logos/btcl.png' },
+//   { name: 'Grameenphone', logo: '/logos/gp.png' },
+// ];
 
 const fadeIn = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0 },
 };
+const orgPromise =fetch("/org.json").then(res=>res.json())
 
 const HeroSection = () => {
+  const organizations = use(orgPromise)
   return (
     <section className="py-10  bg-gray-50">
       <motion.div

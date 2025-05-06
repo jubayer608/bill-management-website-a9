@@ -1,12 +1,7 @@
-import React from 'react';
+import React, { use } from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
 import { motion } from 'framer-motion';
-
-const data = [
-  { name: 'Bills Processed', count: 120000 },
-  { name: 'Active Users', count: 35000 },
-  { name: 'Partner Organizations', count: 15 },
-];
+ const dataPromise = fetch("/data.json").then(res=>res.json())
 
 const fadeIn = {
   hidden: { opacity: 0, y: 30 },
@@ -14,6 +9,7 @@ const fadeIn = {
 };
 
 const StatsSection = () => {
+    const data = use(dataPromise)
   return (
     <section className="py-12 bg-gray-50">
       <motion.div

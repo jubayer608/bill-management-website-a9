@@ -1,0 +1,11 @@
+[
+    { "name": "All", "icon": "https://i.ibb.co.com/r2Wb9FHH/all-1.png" },
+    { "name": "Electricity", "icon": "https://i.ibb.co.com/5xLYTK0B/flash.png" },
+    { "name": "Gas", "icon": "https://i.ibb.co.com/3yzB1JQt/gas.png" },
+    { "name": "Water", "icon": "https://i.ibb.co.com/yBY95fFK/drop.png" },
+    { "name": "Internet", "icon": "https://i.ibb.co.com/35mF8qX5/internet.png" },
+    { "name": "Telephone", "icon": "https://i.ibb.co.com/xKxh48hZ/telephone.png" },
+    { "name": "Credit Card", "icon": "https://i.ibb.co.com/GvPtV32f/atm-card.png" },
+    { "name": "Tv", "icon": "https://i.ibb.co.com/7JQRBJn1/television.png" },
+    { "name": "Tuition", "icon": "https://i.ibb.co.com/LD0dwwqK/alphabet.png" }
+]

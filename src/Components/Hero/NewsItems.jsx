@@ -1,23 +1,6 @@
-import React from 'react';
+import React, { use } from 'react';
 import { motion } from 'framer-motion';
-
-const newsItems = [
-  {
-    title: 'Scheduled Maintenance',
-    date: 'May 6, 2025',
-    description: 'Our system will undergo maintenance from 1 AM to 3 AM. Services may be temporarily unavailable.',
-  },
-  {
-    title: 'New Partnership with bKash',
-    date: 'April 28, 2025',
-    description: 'We’re excited to announce that bKash payments are now fully supported on AmarBill!',
-  },
-  {
-    title: 'Discount on Utility Payments',
-    date: 'April 15, 2025',
-    description: 'Enjoy 5% cashback on all WASA bill payments through AmarBill until May 15.',
-  },
-];
+const newsPromise = fetch("/news.json").then(res=>res.json())
 
 const fadeIn = {
   hidden: { opacity: 0, y: 30 },
@@ -25,6 +8,7 @@ const fadeIn = {
 };
 
 const NewsItems = () => {
+    const newsItems = use(newsPromise)
   return (
     <section className="py-12 bg-white">
       <motion.div

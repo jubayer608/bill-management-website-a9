@@ -1,0 +1,21 @@
+[
+    {
+      "id": 1,
+      "title": "Scheduled Maintenance",
+      "date": "May 6, 2025",
+      "description": "Our system will undergo maintenance from 1 AM to 3 AM. Services may be temporarily unavailable."
+    },
+    {
+      "id": 2,
+      "title": "New Partnership with bKash",
+      "date": "April 28, 2025",
+      "description": "We’re excited to announce that bKash payments are now fully supported on AmarBill!"
+    },
+    {
+      "id": 3,
+      "title": "Discount on Utility Payments",
+      "date": "April 15, 2025",
+      "description": "Enjoy 5% cashback on all WASA bill payments through AmarBill until May 15."
+    }
+  ]
+  

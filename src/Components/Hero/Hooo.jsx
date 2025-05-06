@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { use } from 'react';
 import { motion } from 'framer-motion';
 
 const cardVariants = {
@@ -6,25 +6,9 @@ const cardVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
 };
 
+const cardPromise = fetch("/card.json").then(res=>res.json())
 const Hooo = () => {
-  const cards = [
-    {
-      title: 'Account Security',
-      description: 'We ensure your transactions are secure with top-level encryption and real-time monitoring.',
-    },
-    {
-      title: '24/7 Support',
-      description: 'Our customer support team is available around the clock to assist you with any queries.',
-    },
-    {
-      title: 'Easy Statements',
-      description: 'Download and view your payment history and billing statements anytime you need.',
-    },
-    {
-      title: 'Multi-Payment Options',
-      description: 'Choose from multiple payment methods including bKash, Nagad, Rocket, and bank cards.',
-    },
-  ];
+  const cards = use(cardPromise)
 
   return (
     <div className="w-full max-w-6xl mx-auto px-4 mt-20">

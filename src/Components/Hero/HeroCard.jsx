@@ -27,7 +27,7 @@ const HeroCard = () => {
   ];
 
   return (
-    <div className="relative bg-gradient-to-br from-blue-200 via-white to-indigo-200 py-12 rounded-lg  w-11/12 mx-auto mt-9  flex items-center justify-center">
+    <div className="relative bg-gradient-to-br from-blue-200 via-white to-indigo-200 py-12 rounded-lg w-11/12 mx-auto mt-14 flex items-center justify-center">
       <div className="max-w-6xl mx-auto px-4 w-full">
       <Swiper
   modules={[Navigation, Autoplay]}

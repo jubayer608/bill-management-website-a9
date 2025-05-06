@@ -1,7 +1,26 @@
-import React from "react";
+import React, { use } from "react";
 import { Link, NavLink } from "react-router";
+import { AuthContext } from "../../Provider/AuthProvider";
+import toast from "react-hot-toast";
+
 
 const Navbar = () => {
+  const { user, logOut } = use(AuthContext);
+  const handleLogOut = () => {
+    // console.log("user trying to LogOut");
+    logOut()
+      .then(() => {
+        // alert("You Logged Out successfully");
+       toast.success("logout successfully")
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
+
+
+
+
   const links = (
     <>
       <li>
@@ -17,7 +36,7 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar bg-white/70 backdrop-blur-md shadow-sm mt-4 p-4"
+    <div className="navbar z-[-1]   bg-white/70 backdrop-blur-md shadow-sm mt-4 p-4"
     >
       <div className="navbar-start">
         <div className="dropdown">
@@ -39,7 +58,7 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow"
           >
             {links}
           </ul>
@@ -58,22 +77,63 @@ const Navbar = () => {
         <ul className="menu menu-horizontal px-1 space-x-4">{links}</ul>
       </div>
 
-      <div className="navbar-end gap-3">
-        <Link
-          to="/login"
-          className="relative rounded px-5 py-2.5 overflow-hidden group bg-green-500 hover:bg-gradient-to-r hover:from-green-500 hover:to-green-400 text-white hover:ring-2 hover:ring-offset-2 hover:ring-green-400 transition-all ease-out duration-300"
-        >
-          <span className="absolute right-0 w-8 h-32 -mt-12 transition-all duration-1000 transform translate-x-12 bg-white opacity-10 rotate-12 group-hover:-translate-x-40 ease"></span>
-          <span className="relative">Login</span>
-        </Link>
+      <div className="navbar-end  gap-3">
+      {
+  user ? (
+    <div className="dropdown dropdown-end">
+      <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
+        <div className="w-10 rounded-full">
+          <img
+            alt="Tailwind CSS Navbar component"
+            src={user.photoURL} />
+        </div>
+      </div>
+      <ul
+        tabIndex={0}
+        className="menu menu-sm  dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+         <div className="px-4 py-3 border-b">
+            <h3 className="font-semibold text-gray-800">
+              {user.displayName || "User"}
+            </h3>
+            <p className="text-sm text-gray-500">{user.email}</p>
+          </div>
+          <div className="px-4 py-2 border-b text-sm text-gray-700">
+            Balance: <span className="font-bold text-green-600">10000</span>
+          </div>
+       
+        <button
+            onClick={() => {
+              handleLogOut();
+              
+            }}
+            className="relative w-full rounded px-5 mt-2 py-2.5 overflow-hidden group bg-green-500 hover:bg-gradient-to-r hover:from-green-500 hover:to-green-400 text-white hover:ring-2 hover:ring-offset-2 hover:ring-green-400 transition-all ease-out duration-300"
+          >
+            <span className="absolute right-0 w-8 h-32 -mt-12 transition-all duration-1000 transform translate-x-12 bg-white opacity-10 rotate-12 group-hover:-translate-x-40 ease"></span>
+            <span className="relative text-center">Logout</span>
+          </button>
+          
+          
+      </ul>
+    </div>
+  
+  ) : (
+    <>
+   <Link to="/auth/login" className="relative rounded px-5 py-2.5 overflow-hidden group bg-green-500  hover:bg-gradient-to-r hover:from-green-500 >hover:to-green-400 text-white hover:ring-2 hover:ring-offset-2 hover:ring-green-400 transition-all ease-out duration-300">
+    <span className="absolute right-0 w-8 h-32 -mt-12 transition-all duration-1000 transform translate-x-12 bg-white opacity-10 rotate-12 group-hover:-translate-x-40 ease"></span>
+    <span className="relative">Login</span>
+</Link>
 
-        <Link
-          to="/signup"
-          className="relative rounded px-3 md:px-5 py-2.5 overflow-hidden group bg-green-500 hover:bg-gradient-to-r hover:from-green-500 hover:to-green-400 text-white hover:ring-2 hover:ring-offset-2 hover:ring-green-400 transition-all ease-out duration-300"
-        >
-          <span className="absolute right-0 w-8 h-32 -mt-12 transition-all duration-1000 transform translate-x-12 bg-white opacity-10 rotate-12 group-hover:-translate-x-40 ease"></span>
-          <span className="relative">Register</span>
-        </Link>
+
+<Link to="/auth/register" className="relative rounded px-5 py-2.5 overflow-hidden group bg-green-500  hover:bg-gradient-to-r hover:from-green-500 hover:to-green-400 text-white hover:ring-2 hover:ring-offset-2 hover:ring-green-400 transition-all ease-out duration-300">
+    <span className="absolute right-0 w-8 h-32 -mt-12 transition-all duration-1000 transform translate-x-12 bg-white opacity-10 rotate-12 group-hover:-translate-x-40 ease"></span>
+    <span className="relative">Register</span>
+</Link>
+    </>
+  )
+}
+
+
+
       </div>
     </div>
   );
