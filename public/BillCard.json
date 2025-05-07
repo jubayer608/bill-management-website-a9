@@ -6,7 +6,8 @@
       "organization": "DESCO",
       "organization_image": "https://i.ibb.co.com/QvVb1WHs/dhaka-electric-supply-company-seeklogo.png",
       "amount": 1150,
-      "due_date": "2025-05-06"
+      "due_date": "2025-05-06",
+      "paid": false
     },
     {
       "id": 2,
@@ -15,7 +16,9 @@
       "organization": "NESCO",
       "organization_image": "https://i.ibb.co.com/DgLm5g88/nesco-seeklogo.png",
       "amount": 1300,
-      "due_date": "2025-05-07"
+      "due_date": "2025-05-07",
+      "paid": false
+      
     },
     {
       "id": 3,
@@ -24,7 +27,8 @@
       "organization": "BPDB",
       "organization_image": "https://i.ibb.co.com/1t9ctk8w/bangladesh-bidyut-unnayan-board-seeklogo.png",
       "amount": 1450,
-      "due_date": "2025-05-08"
+      "due_date": "2025-05-08",
+      "paid": false
     },
     {
       "id": 4,
@@ -33,7 +37,8 @@
       "organization": "WZPDCL",
       "organization_image": "https://i.ibb.co.com/m1Fw3NB/west-power-distribution-co-logo-WZPDCL-Logo.png",
       "amount": 1600,
-      "due_date": "2025-05-09"
+      "due_date": "2025-05-09",
+      "paid": false
     },
     {
       "id": 5,
@@ -42,7 +47,8 @@
       "organization": "REB",
       "organization_image": "https://i.ibb.co.com/84gcwCqh/Daily-sun-2017-06-23-05-47.jpg",
       "amount": 1000,
-      "due_date": "2025-05-10"
+      "due_date": "2025-05-10",
+      "paid": false
     },
     {
       "id": 6,
@@ -51,7 +57,8 @@
       "organization": "Titas Gas",
       "organization_image": "https://i.ibb.co.com/qFkJpVbv/titash-gas-logo-png-seeklogo-333374.png",
       "amount": 1150,
-      "due_date": "2025-05-11"
+      "due_date": "2025-05-11",
+      "paid": false
     },
     {
       "id": 7,
@@ -60,7 +67,8 @@
       "organization": "Bakhrabad Gas",
       "organization_image": "https://i.ibb.co.com/v6mb554R/images-q-tbn-ANd9-Gc-QK27-H7w-NIU-n-MEomlj2-Rx-If-Xa9cy-SZwqnh-Ow-s.jpg",
       "amount": 1300,
-      "due_date": "2025-05-12"
+      "due_date": "2025-05-12",
+      "paid": false
     },
     {
       "id": 8,
@@ -69,7 +77,8 @@
       "organization": "Jalalabad Gas",
       "organization_image": "https://i.ibb.co.com/qFsbqTDZ/2022-01-06-09-20-1f8a459b59ef6ecb6bb7d4c8401730af.png",
       "amount": 1450,
-      "due_date": "2025-05-13"
+      "due_date": "2025-05-13",
+      "paid": false
     },
     {
       "id": 9,
@@ -78,7 +87,8 @@
       "organization": "Karnafuli Gas",
       "organization_image": "https://i.ibb.co.com/LzVyTVZd/karnaphuli-gas-distribution-company-ltd-logo-50-C4639246-seeklogo-com.png",
       "amount": 1600,
-      "due_date": "2025-05-14"
+      "due_date": "2025-05-14",
+      "paid": false
     },
     {
       "id": 10,
@@ -87,7 +97,8 @@
       "organization": "Pashchimanchal Gas",
       "organization_image": "https://i.ibb.co.com/q368KwKQ/images-q-tbn-ANd9-Gc-TPwcjt-Kvi-Tikp-Vtw5-r-DXo-gsv-Y0-tb-FFu-Bg-s.jpg",
       "amount": 1000,
-      "due_date": "2025-05-15"
+      "due_date": "2025-05-15",
+      "paid": false
     },
     {
       "id": 11,
@@ -96,7 +107,8 @@
       "organization": "Dhaka WASA",
       "organization_image": "https://i.ibb.co.com/mCf9PFgg/dhaka-wasa-logo-3-D4-FF62-D45-seeklogo-com.png",
       "amount": 1150,
-      "due_date": "2025-05-16"
+      "due_date": "2025-05-16",
+      "paid": false
     },
     {
       "id": 12,
@@ -105,7 +117,8 @@
       "organization": "Chattogram WASA",
       "organization_image": "https://i.ibb.co.com/93SSJyXN/chattogram-wasa-logo-A6-C0-E14101-seeklogo-com.png",
       "amount": 1300,
-      "due_date": "2025-05-17"
+      "due_date": "2025-05-17",
+      "paid": false
     },
     {
       "id": 13,
@@ -114,7 +127,8 @@
       "organization": "Khulna WASA",
       "organization_image": "https://i.ibb.co.com/JWk4k6S8/images-q-tbn-ANd9-Gc-QVrt-QOfg-Sl-Ee5gcxh-M61zh-Tj2-KSFtzk3-YTBw-s.jpg",
       "amount": 1450,
-      "due_date": "2025-05-18"
+      "due_date": "2025-05-18",
+      "paid": false
     },
     {
       "id": 14,
@@ -123,7 +137,8 @@
       "organization": "Rajshahi WASA",
       "organization_image": "https://i.ibb.co.com/4Zhxf51s/download-1.jpg",
       "amount": 1600,
-      "due_date": "2025-05-19"
+      "due_date": "2025-05-19",
+      "paid": false
     },
     {
       "id": 15,
@@ -132,7 +147,8 @@
       "organization": "Dhaka Water ATM",
       "organization_image": "https://i.ibb.co.com/wr2gcH2q/1580140909.jpg",
       "amount": 1000,
-      "due_date": "2025-05-20"
+      "due_date": "2025-05-20",
+      "paid": false
     },
     {
       "id": 16,
@@ -141,7 +157,8 @@
       "organization": "Link3",
       "organization_image": "https://i.ibb.co.com/1GXpkLCy/link3-logo-png-seeklogo-84448.png",
       "amount": 1150,
-      "due_date": "2025-05-21"
+      "due_date": "2025-05-21",
+      "paid": false
     },
     {
       "id": 17,
@@ -150,7 +167,8 @@
       "organization": "Carnival",
       "organization_image": "https://i.ibb.co.com/zTd96r9g/7d44c965b743d91de5f45cfa03322b0f.jpg",
       "amount": 1300,
-      "due_date": "2025-05-22"
+      "due_date": "2025-05-22",
+      "paid": false
     },
     {
       "id": 18,
@@ -159,7 +177,8 @@
       "organization": "BDCOM",
       "organization_image": "https://i.ibb.co.com/v6DFF4LP/bdcom-logo-social.jpg",
       "amount": 1450,
-      "due_date": "2025-05-23"
+      "due_date": "2025-05-23",
+      "paid": false
     },
     {
       "id": 19,
@@ -168,7 +187,8 @@
       "organization": "Amber IT",
       "organization_image": "https://i.ibb.co.com/mrtx6wYn/1631356177971-e-2147483647-v-beta-t-h-Lq8goa-Fgx-If0-Me-T8ob-MGst-Sv6-UBi-s-UYe-oh-LEj-JDI.jpg",
       "amount": 1600,
-      "due_date": "2025-05-24"
+      "due_date": "2025-05-24",
+      "paid": false
     },
     {
       "id": 20,
@@ -177,7 +197,8 @@
       "organization": "KS Network",
       "organization_image": "https://i.ibb.co.com/8LYwtFFt/images-q-tbn-ANd9-Gc-RWPR7-Kah-Xu-CN11nqo-Sub-UFny-P-AXpi3-Tiu-YQ-s.png",
       "amount": 1000,
-      "due_date": "2025-05-25"
+      "due_date": "2025-05-25",
+      "paid": false
     },
     {
       "id": 21,
@@ -186,7 +207,8 @@
       "organization": "BTCL",
       "organization_image": "https://i.ibb.co.com/07c0qGB/bangladesh-telecommunications-company-limited-logo-20800-B9-E80-seeklogo-com.png",
       "amount": 1150,
-      "due_date": "2025-05-26"
+      "due_date": "2025-05-26",
+      "paid": false
     },
     {
       "id": 22,
@@ -195,7 +217,8 @@
       "organization": "TeleTalk",
       "organization_image": "https://i.ibb.co.com/Y7whtht6/Tele-Talk-Logo-wine.png",
       "amount": 1300,
-      "due_date": "2025-05-27"
+      "due_date": "2025-05-27",
+      "paid": false
     },
     {
       "id": 23,
@@ -204,7 +227,8 @@
       "organization": "Grameenphone",
       "organization_image": "https://i.ibb.co.com/SXs10hg8/grameenphone-logo-6-C1403-D0-AB-seeklogo-com.png",
       "amount": 1450,
-      "due_date": "2025-05-28"
+      "due_date": "2025-05-28",
+      "paid": false
     },
     {
       "id": 24,
@@ -213,7 +237,8 @@
       "organization": "Banglalink",
       "organization_image": "https://i.ibb.co.com/JwVfNnXN/banglalink-logo-AD8-E9793-E7-seeklogo-com.png",
       "amount": 1600,
-      "due_date": "2025-05-29"
+      "due_date": "2025-05-29",
+      "paid": false
     },
     {
       "id": 25,
@@ -222,7 +247,8 @@
       "organization": "Robi",
       "organization_image": "https://i.ibb.co.com/F4GxsN7B/robi-logo-png-seeklogo-271552.png",
       "amount": 1000,
-      "due_date": "2025-05-05"
+      "due_date": "2025-05-05",
+      "paid": false
     },
     {
       "id": 26,
@@ -231,7 +257,8 @@
       "organization": "RealVU",
       "organization_image": "https://i.ibb.co.com/35DrLp9k/images-q-tbn-ANd9-Gc-Tbyc-V6e-N-PRI8ujx57x-DTFi-Bm4-WRc-Msc-JWQ-s.jpg",
       "amount": 1150,
-      "due_date": "2025-05-06"
+      "due_date": "2025-05-06",
+      "paid": false
     },
     {
       "id": 27,
@@ -240,7 +267,8 @@
       "organization": "Akash DTH",
       "organization_image": "https://i.ibb.co.com/C3Tjm8wQ/Akash-DTH-Service-In-Bangladesh.jpg",
       "amount": 1300,
-      "due_date": "2025-05-07"
+      "due_date": "2025-05-07",
+      "paid": false
     },
     {
       "id": 28,
@@ -249,7 +277,8 @@
       "organization": "Dish Network",
       "organization_image": "https://i.ibb.co.com/rKpQRsBr/dish-network-logo-png-seeklogo-41949.png",
       "amount": 1450,
-      "due_date": "2025-05-08"
+      "due_date": "2025-05-08",
+      "paid": false
     },
     {
       "id": 29,
@@ -258,7 +287,8 @@
       "organization": "Bongo TV",
       "organization_image": "https://i.ibb.co.com/PzmGn55d/i-Kbu-RPSRo-Y5-Ra-r32szg51-Wk-d22-IRDfh-CSQRcv-Gm-FSYWfxaq-A05-Bdc-Q-6-D52blk-Pyo.png",
       "amount": 1600,
-      "due_date": "2025-05-09"
+      "due_date": "2025-05-09",
+      "paid": false
     },
     {
       "id": 30,
@@ -267,7 +297,8 @@
       "organization": "Toffee",
       "organization_image": "https://i.ibb.co.com/gZcGN2mh/com-banglalink-toffee-icon-2025-01-14-15-11-51.png",
       "amount": 1000,
-      "due_date": "2025-05-10"
+      "due_date": "2025-05-10",
+      "paid": false
     },
     {
       "id": 31,
@@ -276,7 +307,8 @@
       "organization": "BRAC Bank",
       "organization_image": "https://i.ibb.co.com/Zp01vV7x/Xpf-I2-Fpk-Got6a-S846y-bfftiv-BCc-Q6gn-BXoh-Ya-GV16hy-CN-J4-Wt-Mar-Sf1-Bs-HOTZTA-w600-h300-pc0xfffff.png",
       "amount": 1150,
-      "due_date": "2025-05-11"
+      "due_date": "2025-05-11",
+      "paid": false
     },
     {
       "id": 32,
@@ -285,7 +317,8 @@
       "organization": "DBBL",
       "organization_image": "https://i.ibb.co.com/6Rzv5TXJ/dutch-bangla-bank-ltd-logo-png-seeklogo-310356.png",
       "amount": 1300,
-      "due_date": "2025-05-12"
+      "due_date": "2025-05-12",
+      "paid": false
     },
     {
       "id": 33,
@@ -294,7 +327,8 @@
       "organization": "City Bank",
       "organization_image": "https://i.ibb.co.com/FLmJ49C2/city-bank-bangladesh-logo-png-seeklogo-322182.png",
       "amount": 1450,
-      "due_date": "2025-05-13"
+      "due_date": "2025-05-13",
+      "paid": false
     },
     {
       "id": 34,
@@ -303,7 +337,8 @@
       "organization": "Standard Chartered",
       "organization_image": "https://i.ibb.co.com/BK6ft2x9/SC-head-office-2022-scaled.jpg",
       "amount": 1600,
-      "due_date": "2025-05-14"
+      "due_date": "2025-05-14",
+      "paid": false
     },
     {
       "id": 35,
@@ -312,7 +347,8 @@
       "organization": "EBL",
       "organization_image": "https://i.ibb.co.com/CK9Kkj77/eastern-bank-limited-logo-png-seeklogo-244811.png",
       "amount": 1000,
-      "due_date": "2025-05-15"
+      "due_date": "2025-05-15",
+      "paid": false
     },
     {
       "id": 36,
@@ -321,7 +357,8 @@
       "organization": "Dhaka University",
       "organization_image": "https://i.ibb.co.com/6cFLw1Dq/b8dd01804509a6f621cc1ff30727298c.jpg",
       "amount": 1150,
-      "due_date": "2025-05-16"
+      "due_date": "2025-05-16",
+      "paid": false
     },
     {
       "id": 37,
@@ -330,7 +367,8 @@
       "organization": "NSU",
       "organization_image": "https://i.ibb.co.com/q3jrgHkq/north-south-university1451.jpg",
       "amount": 1300,
-      "due_date": "2025-05-17"
+      "due_date": "2025-05-17",
+      "paid": false
     },
     {
       "id": 38,
@@ -339,7 +377,8 @@
       "organization": "AIUB",
       "organization_image": "https://i.ibb.co.com/yBZFcPVW/aiub-logo-png-seeklogo-343620.png",
       "amount": 1450,
-      "due_date": "2025-05-18"
+      "due_date": "2025-05-18",
+      "paid": false
     },
     {
       "id": 39,
@@ -348,7 +387,8 @@
       "organization": "BRAC University",
       "organization_image": "https://i.ibb.co.com/r2ZRbGXN/brac-university-logo-C8-B858-CCE1-seeklogo-com.png",
       "amount": 1600,
-      "due_date": "2025-05-19"
+      "due_date": "2025-05-19",
+      "paid": false
     },
     {
       "id": 40,
@@ -357,6 +397,7 @@
       "organization": "IUB",
       "organization_image": "https://i.ibb.co.com/LXP47Cz1/meta-logo.png",
       "amount": 1000,
-      "due_date": "2025-05-20"
+      "due_date": "2025-05-20",
+      "paid": false
     }
   ]

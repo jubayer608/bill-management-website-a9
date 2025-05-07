@@ -1,8 +1,8 @@
-import { use, useState } from "react";
+import { useContext, useState } from "react";
 import { AuthContext } from "../Provider/AuthProvider";
-
+import { toast } from 'react-hot-toast';
 const Profile = () => {
-    const{user}=use(AuthContext)
+  const { user, updateUser, setUser } = useContext(AuthContext);
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState(user?.displayName || "");
   const [photoURL, setPhotoURL] = useState(user?.photoURL || "https://i.ibb.co/yYn7rBW/default-user.png");
@@ -10,15 +10,23 @@ const Profile = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // এখানে তুমি Firebase বা অন্য API দিয়ে ইউজারের তথ্য আপডেট করতে পারো
-    console.log("Submitting:", { name, photoURL });
+    const updatedData = {
+      displayName: name,
+      photoURL: photoURL,
+    };
 
-    // আপডেটের পর এডিট মোড বন্ধ করে দাও
-    setEditing(false);
+    updateUser(updatedData)
+      .then(() => {
+        setUser({ ...user, ...updatedData });
+        setEditing(false);
+        toast.success("Profile updated successfully!");
+      })
+      .catch((err) => {
+        console.error("Update failed:", err);
+      });
   };
 
   const handleCancel = () => {
-    // পূর্বের মানে ফিরে যাও
     setName(user?.displayName || "");
     setPhotoURL(user?.photoURL || "");
     setEditing(false);
@@ -55,7 +63,7 @@ const Profile = () => {
           </div>
 
           <div className="w-full">
-            <label className="block text-sm mb-1">PhotoURL</label>
+            <label className="block text-sm mb-1">Photo URL</label>
             <input
               type="text"
               className="w-full px-3 py-2 rounded bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-green-500"
@@ -69,7 +77,7 @@ const Profile = () => {
               type="submit"
               className="bg-green-600 px-4 py-2 rounded hover:bg-green-500 transition"
             >
-              Submit
+              Save
             </button>
             <button
               type="button"

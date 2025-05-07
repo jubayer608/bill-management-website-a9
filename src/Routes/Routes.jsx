@@ -15,14 +15,23 @@ const router = createBrowserRouter([
     Component: Root,
     children: [
       { index: true, Component: Home },
-      { path: "bills",
-        element:<PrivateRoute><Bills></Bills></PrivateRoute>,
-        loader:()=>fetch("../BillCard.json")
-        
-       
-    
-    },
-      { path: "profile",  element:<PrivateRoute><Profile></Profile></PrivateRoute>},
+      {
+        path: "bills",
+        element: (
+          <PrivateRoute>
+            <Bills></Bills>
+          </PrivateRoute>
+        ),
+        loader: () => fetch("../BillCard.json"),
+      },
+      {
+        path: "profile",
+        element: (
+          <PrivateRoute>
+            <Profile></Profile>
+          </PrivateRoute>
+        ),
+      },
     ],
   },
   {
@@ -46,7 +55,7 @@ const router = createBrowserRouter([
         <BillsDetails></BillsDetails>
       </PrivateRoute>
     ),
-    loader:()=>fetch("../BillCard.json")
+    loader: () => fetch("../BillCard.json"),
   },
 ]);
 

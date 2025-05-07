@@ -7,7 +7,7 @@ const cardVariants = {
 };
 
 const cardPromise = fetch("/card.json").then(res=>res.json())
-const Hooo = () => {
+const Card = () => {
   const cards = use(cardPromise)
 
   return (
@@ -40,4 +40,4 @@ const Hooo = () => {
   );
 };
 
-export default Hooo;
+export default Card;

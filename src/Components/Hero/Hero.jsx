@@ -1,66 +1,81 @@
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
-import 'swiper/css/grid';
-import { Grid, Autoplay } from 'swiper/modules';
+import 'swiper/css/navigation';
+import { Navigation, Autoplay } from 'swiper/modules';
+import { Link } from 'react-router';
 
 const Hero = () => {
-  const organizations = [
-    { name: 'DESCO', img: 'https://upload.wikimedia.org/wikipedia/en/6/68/DESCO_Logo.png' },
-    { name: 'NESCO', img: 'https://upload.wikimedia.org/wikipedia/en/e/e0/NESCO_logo.png' },
-    { name: 'WASA', img: 'https://upload.wikimedia.org/wikipedia/en/7/70/WASA_logo.png' },
-    { name: 'TITAS', img: 'https://upload.wikimedia.org/wikipedia/en/5/55/TITAS_Gas_Logo.png' },
-    { name: 'BTCL', img: 'https://upload.wikimedia.org/wikipedia/en/2/2e/BTCL_logo.png' },
-    { name: 'PGCB', img: 'https://upload.wikimedia.org/wikipedia/en/f/f1/PGCB_logo.png' },
+  const slides = [
+    {
+      id: 1,
+      title: 'Pay Electricity & Gas Bills Instantly',
+      description: 'DESCO, NESCO, TITAS payments now at your fingertips. Fast & reliable service.',
+      image: 'https://i.ibb.co.com/LdJQtg8d/pay-goods-by-credit-card-through-smartphone-coffee-shop.jpg',
+    },
+    {
+      id: 2,
+      title: 'Water & Internet Bill Payments',
+      description: 'WASA and broadband payments managed smoothly and securely.',
+      image: 'https://i.ibb.co.com/W4LgxsC7/front-view-man-shopping-online-using-tablet-credit-card.jpg',
+    },
+    {
+      id: 3,
+      title: 'Secure & Instant Transactions',
+      description: 'All your payments are encrypted and confirmed instantly.',
+      image: 'https://i.ibb.co.com/yMFMxWC/People-using-online-payment-mobile-app.jpg',
+    },
   ];
 
   return (
-    <div className="bg-gradient-to-br from-blue-200 via-white to-indigo-200 py-24 min-h-screen flex flex-col items-center justify-center gap-16">
-      {/* Main Hero Section */}
-      <div className="text-center max-w-2xl">
-        <h1 className="text-4xl md:text-6xl font-extrabold text-gray-800 mb-6">Easy Utility Bill Payment</h1>
-        <p className="text-gray-700 text-lg md:text-xl mb-8">Pay electricity, gas, water, internet, and more directly from your balance with just a few clicks.</p>
-        <button className="bg-blue-700 text-white px-8 py-3 rounded-full hover:bg-blue-800 transition">Get Started</button>
-      </div>
+    <div className="relative bg-gradient-to-br from-blue-200 via-white to-indigo-200 py-12 rounded-lg w-11/12 mx-auto mt-14 flex items-center justify-center">
+      <div className="max-w-6xl mx-auto px-4 w-full">
+      <Swiper
+  modules={[Navigation, Autoplay]}
+  navigation={{
+    nextEl: '.swiper-button-next-custom',
+    prevEl: '.swiper-button-prev-custom',
+  }}
+  autoplay={{ delay: 4000 }}
+  loop
+  className="relative rounded-2xl shadow-xl"
+>
+  {slides.map((slide) => (
+    <SwiperSlide key={slide.id}>
+      <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-8 py-16 px-6 md:px-12">
+        <div>
+          <h2 className="text-4xl md:text-6xl font-extrabold text-gray-800 mb-6">{slide.title}</h2>
+          <p className="text-gray-700 text-lg md:text-xl mb-8">{slide.description}</p>
 
-      {/* Organization Logos Section */}
-      <div className="max-w-5xl w-full px-4">
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-8">We Work With</h2>
-        <Swiper
-          modules={[Grid, Autoplay]}
-          grid={{ rows: 2, fill: 'row' }}
-          spaceBetween={30}
-          slidesPerView={3}
-          autoplay={{ delay: 2500 }}
-          loop
-          className="w-full"
-        >
-          {organizations.map((org, idx) => (
-            <SwiperSlide key={idx} className="flex flex-col items-center justify-center p-4">
-              <img src={org.img} alt={org.name} className="w-24 h-24 object-contain mb-2" />
-              <p className="text-center text-gray-700 font-medium">{org.name}</p>
-            </SwiperSlide>
-          ))}
-        </Swiper>
+          <Link  to="/bills" className="relative inline-flex items-center px-12 py-3 overflow-hidden text-lg font-medium text-indigo-600 border-2 border-indigo-600 rounded-full hover:text-white group hover:bg-gray-50">
+            <span className="absolute left-0 block w-full h-0 transition-all bg-indigo-600 opacity-100 group-hover:h-full top-1/2 group-hover:top-0 duration-400 ease"></span>
+            <span className="absolute right-0 flex items-center justify-start w-10 h-10 duration-300 transform translate-x-full group-hover:translate-x-0 ease">
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </span>
+            <span className="relative">Pay Bill</span>
+          </Link>
+        </div>
+        <div>
+          <img src={slide.image} alt={slide.title} className="w-full h-auto rounded-xl shadow-lg" />
+        </div>
       </div>
+    </SwiperSlide>
+  ))}
 
-      {/* Additional Sections Placeholder */}
-      <div className="w-full max-w-6xl px-4 grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
-        <div className="bg-white rounded-lg shadow p-6">
-          <h3 className="text-xl font-semibold mb-4">Account Security</h3>
-          <p className="text-gray-600">We ensure your transactions are secure with top-level encryption and real-time monitoring.</p>
-        </div>
-        <div className="bg-white rounded-lg shadow p-6">
-          <h3 className="text-xl font-semibold mb-4">24/7 Support</h3>
-          <p className="text-gray-600">Our customer support team is available around the clock to assist you with any queries.</p>
-        </div>
-        <div className="bg-white rounded-lg shadow p-6">
-          <h3 className="text-xl font-semibold mb-4">Easy Statements</h3>
-          <p className="text-gray-600">Download and view your payment history and billing statements anytime you need.</p>
-        </div>
-        <div className="bg-white rounded-lg shadow p-6">
-          <h3 className="text-xl font-semibold mb-4">Multi-Payment Options</h3>
-          <p className="text-gray-600">Choose from multiple payment methods including bKash, Nagad, Rocket, and bank cards.</p>
-        </div>
+  {/* Bottom Centered Arrows */}
+  <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-6">
+    <div className="swiper-button-prev-custom bg-white/80 hover:bg-white text-blue-700 rounded-full p-3 shadow-md cursor-pointer">
+      <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
+    </div>
+    <div className="swiper-button-next-custom bg-white/80 hover:bg-white text-blue-700 rounded-full p-3 shadow-md cursor-pointer">
+      <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+      </svg>
+    </div>
+  </div>
+</Swiper>
+
       </div>
     </div>
   );

@@ -48,8 +48,8 @@ const BillCard = ({ bills }) => {
           <Link
             to={`/bills-details/${id}`}
           
-          className="bg-green-500 hover:bg-green-600 transition-colors text-white font-semibold py-2 px-4 rounded-lg shadow w-full md:w-auto">
-            See Details
+          className="bg-green-500 text-center hover:bg-green-600 transition-colors text-white font-semibold py-2 px-4 rounded-lg shadow w-full md:w-auto">
+            Pay
           </Link>
         </div>
       </div>
