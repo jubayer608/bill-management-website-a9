@@ -1,24 +1,33 @@
-import React from 'react';
+import React, { use } from 'react';
 import { motion } from 'framer-motion';
 import { toast } from 'react-hot-toast';
 import { useNavigate } from 'react-router';
+import { AuthContext } from '../../Provider/AuthProvider';
 const BillDetailsCard = ({ bills }) => {
   const navigate = useNavigate();
+ const{balance,setBalance}=use(AuthContext)
+ const handlePay = () => {
+  const paidBills = JSON.parse(localStorage.getItem('paidBills')) || [];
 
-  const handlePay = () => {
-    const paidBills = JSON.parse(localStorage.getItem('paidBills')) || [];
+  if (paidBills.includes(bills.id)) {
+    toast.error("You have already paid this bill.");
+    return;
+  }
 
-    if (paidBills.includes(bills.id)) {
-      toast.error("You have already paid this bill.");
-      return;
-    }
+  if (balance < bills.amount) {
+    toast.error("Not enough balance to pay this bill.");
+    return;
+  }
 
-    paidBills.push(bills.id);
-    localStorage.setItem('paidBills', JSON.stringify(paidBills));
-    toast.success("Payment Successful ✅");
-    navigate('/bills');
-  };
+  const newBalance = balance - bills.amount;
+  setBalance(newBalance); // Context + localStorage update
 
+  paidBills.push(bills.id);
+  localStorage.setItem('paidBills', JSON.stringify(paidBills));
+
+  toast.success("Payment Successful ✅");
+  navigate('/bills');
+};
   return (
     <motion.div
       initial={{ opacity: 0, y: 40 }}

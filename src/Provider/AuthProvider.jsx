@@ -18,6 +18,14 @@ const AuthProvider = ({ children }) => {
   const provider = new GoogleAuthProvider()
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [balance, setBalance] = useState(() => {
+    const saved = localStorage.getItem("userBalance");
+    return saved ? parseFloat(saved) : 10000; // initial default balance
+  });
+  const updateBalance = (newBalance) => {
+    setBalance(newBalance);
+    localStorage.setItem("userBalance", newBalance.toString());
+  };
 
 //   console.log(loading, user);
 
@@ -61,7 +69,9 @@ const AuthProvider = ({ children }) => {
     loading,
     setLoading,
     updateUser,
-    googleLogin
+    googleLogin,
+    balance,
+    setBalance: updateBalance
   };
   return <AuthContext value={authData}>{children}</AuthContext>;
 };
