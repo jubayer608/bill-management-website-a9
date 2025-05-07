@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="bg-gradient-to-br from-blue-100 via-white to-indigo-100 text-gray-700 py-10 mt-16 border-t">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
-        {/* Logo & About */}
+       
         <div>
           <Link to="/" className="flex items-center text-2xl font-bold text-gray-800 mb-3">
             <img src="https://i.ibb.co/B2rX7pZ1/bill.png" alt="AmarBill Logo" className="w-10 mr-2" />
@@ -16,7 +16,7 @@ const Footer = () => {
           </p>
         </div>
 
-        {/* Quick Links */}
+       
         <div>
           <h4 className="text-lg font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm">
@@ -27,7 +27,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Contact */}
+        
         <div>
           <h4 className="text-lg font-semibold mb-3">Contact</h4>
           <p className="text-sm mb-2">Email: support@amarbill.com</p>

@@ -20,7 +20,7 @@ const BillDetailsCard = ({ bills }) => {
   }
 
   const newBalance = balance - bills.amount;
-  setBalance(newBalance); // Context + localStorage update
+  setBalance(newBalance); 
 
   paidBills.push(bills.id);
   localStorage.setItem('paidBills', JSON.stringify(paidBills));

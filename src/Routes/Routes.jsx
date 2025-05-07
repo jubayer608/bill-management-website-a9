@@ -9,6 +9,7 @@ import Register from "../Pages/Register";
 import PrivateRoute from "../Provider/PrivateRoute";
 import BillsDetails from "../Pages/BillsDetails";
 import Loading from "../Components/Loading/Loading";
+import ErrorPage from "../Pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
@@ -60,6 +61,10 @@ const router = createBrowserRouter([
     loader: () => fetch("../BillCard.json"),
     hydrateFallbackElement:<Loading></Loading>
   },
+  {
+    path:"/*",
+    element:<ErrorPage></ErrorPage>
+  }
 ]);
 
 export default router;
