@@ -3,28 +3,30 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import { Navigation, Autoplay } from 'swiper/modules';
 import { Link } from 'react-router';
-
+import { use } from 'react';
+const heroPromise = fetch("/hero.json").then(res=>res.json())
 const Hero = () => {
-  const slides = [
-    {
-      id: 1,
-      title: 'Pay Electricity & Gas Bills Instantly',
-      description: 'DESCO, NESCO, TITAS payments now at your fingertips. Fast & reliable service.',
-      image: 'https://i.ibb.co.com/LdJQtg8d/pay-goods-by-credit-card-through-smartphone-coffee-shop.jpg',
-    },
-    {
-      id: 2,
-      title: 'Water & Internet Bill Payments',
-      description: 'WASA and broadband payments managed smoothly and securely.',
-      image: 'https://i.ibb.co.com/W4LgxsC7/front-view-man-shopping-online-using-tablet-credit-card.jpg',
-    },
-    {
-      id: 3,
-      title: 'Secure & Instant Transactions',
-      description: 'All your payments are encrypted and confirmed instantly.',
-      image: 'https://i.ibb.co.com/yMFMxWC/People-using-online-payment-mobile-app.jpg',
-    },
-  ];
+  const slides = use(heroPromise)
+  // const slides = [
+  //   {
+  //     id: 1,
+  //     title: 'Pay Electricity & Gas Bills Instantly',
+  //     description: 'DESCO, NESCO, TITAS payments now at your fingertips. Fast & reliable service.',
+  //     image: 'https://i.ibb.co.com/LdJQtg8d/pay-goods-by-credit-card-through-smartphone-coffee-shop.jpg',
+  //   },
+  //   {
+  //     id: 2,
+  //     title: 'Water & Internet Bill Payments',
+  //     description: 'WASA and broadband payments managed smoothly and securely.',
+  //     image: 'https://i.ibb.co.com/W4LgxsC7/front-view-man-shopping-online-using-tablet-credit-card.jpg',
+  //   },
+  //   {
+  //     id: 3,
+  //     title: 'Secure & Instant Transactions',
+  //     description: 'All your payments are encrypted and confirmed instantly.',
+  //     image: 'https://i.ibb.co.com/yMFMxWC/People-using-online-payment-mobile-app.jpg',
+  //   },
+  // ];
 
   return (
     <div className="relative bg-gradient-to-br from-blue-200 via-white to-indigo-200 py-12 rounded-lg w-11/12 mx-auto mt-14 flex items-center justify-center">

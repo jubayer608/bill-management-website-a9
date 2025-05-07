@@ -6,12 +6,19 @@ import BillCard from "../Components/BillCard/BillCard";
 const Bills = () => {
   const { id } = useParams(); //string
   const data = useLoaderData();
+  const paidBills = JSON.parse(localStorage.getItem('paidBills')) || [];
+
+  const updatedData = data.map(bill => ({
+    ...bill,
+    paid: paidBills.includes(bill.id),
+  }));
+
 
   const [selectedType, setSelectedType] = useState("All");
   const filteredBills =
     selectedType === "All"
-      ? data
-      : data.filter(
+      ? updatedData
+      : updatedData.filter(
           (bills) =>
             bills.bill_type.toLowerCase() === selectedType.toLowerCase()
         );

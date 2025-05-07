@@ -8,6 +8,7 @@ import Login from "../Pages/Login";
 import Register from "../Pages/Register";
 import PrivateRoute from "../Provider/PrivateRoute";
 import BillsDetails from "../Pages/BillsDetails";
+import Loading from "../Components/Loading/Loading";
 
 const router = createBrowserRouter([
   {
@@ -23,6 +24,7 @@ const router = createBrowserRouter([
           </PrivateRoute>
         ),
         loader: () => fetch("../BillCard.json"),
+        hydrateFallbackElement:<Loading></Loading>
       },
       {
         path: "profile",
@@ -56,6 +58,7 @@ const router = createBrowserRouter([
       </PrivateRoute>
     ),
     loader: () => fetch("../BillCard.json"),
+    hydrateFallbackElement:<Loading></Loading>
   },
 ]);
 

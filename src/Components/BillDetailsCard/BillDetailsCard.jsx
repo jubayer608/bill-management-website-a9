@@ -1,7 +1,24 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-
+import { toast } from 'react-hot-toast';
+import { useNavigate } from 'react-router';
 const BillDetailsCard = ({ bills }) => {
+  const navigate = useNavigate();
+
+  const handlePay = () => {
+    const paidBills = JSON.parse(localStorage.getItem('paidBills')) || [];
+
+    if (paidBills.includes(bills.id)) {
+      toast.error("You have already paid this bill.");
+      return;
+    }
+
+    paidBills.push(bills.id);
+    localStorage.setItem('paidBills', JSON.stringify(paidBills));
+    toast.success("Payment Successful ✅");
+    navigate('/bills');
+  };
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 40 }}
@@ -42,9 +59,18 @@ const BillDetailsCard = ({ bills }) => {
         </div>
 
         <div className="flex justify-center md:justify-end w-full md:w-auto">
-          <button className="bg-green-500 hover:bg-green-600 active:scale-95 transition-transform text-white font-semibold py-2 px-6 rounded-lg shadow-md w-full md:w-auto">
-            Pay Bill
-          </button>
+          {bills.paid || (JSON.parse(localStorage.getItem('paidBills')) || []).includes(bills.id) ? (
+            <span className="bg-green-600 text-white font-semibold py-2 px-6 rounded-lg shadow-md">
+              ✅ Already Paid
+            </span>
+          ) : (
+            <button
+              onClick={handlePay}
+              className="bg-green-500 hover:bg-green-600 active:scale-95 transition-transform text-white font-semibold py-2 px-6 rounded-lg shadow-md w-full md:w-auto"
+            >
+              Pay Bill
+            </button>
+          )}
         </div>
       </div>
     </motion.div>
