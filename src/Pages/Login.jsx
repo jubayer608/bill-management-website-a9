@@ -1,7 +1,6 @@
 import React, { use, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../Provider/AuthProvider";
-// import { AuthContext } from "../provider/AuthProvider";
 
 const Login = () => {
   const [error, setError] = useState("");
@@ -23,23 +22,18 @@ const Login = () => {
       })
       .catch((error) => {
         const errorCode = error.code;
-        // const errorMessage = error.message;
-        // alert(errorCode, errorMessage);
         setError(errorCode);
       });
   };
 const handleGoogleLogin =()=>{
   googleLogin()
   .then(result=>{
-    // console.log(result.user)
-    // console.log(user);
         navigate(`${location.state ? location.state : "/"}`);
   })
   .catch(error=>{
     console.log(error.message)
   })
 }
-
 
 
   return (

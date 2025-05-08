@@ -1,7 +1,7 @@
 import React, { use } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
-import { motion } from 'framer-motion';
+import { motion } from "motion/react"
 import 'swiper/css';
 const testimonialsPromise=fetch("/testimonials.json").then(res=>res.json())
 

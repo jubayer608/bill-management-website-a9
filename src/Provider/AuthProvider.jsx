@@ -1,5 +1,4 @@
 import React, { createContext, useEffect, useState } from "react";
-// import app from "../firebase/firebase.config";
 export const AuthContext = createContext();
 import {
   createUserWithEmailAndPassword,
@@ -20,7 +19,7 @@ const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
   const [balance, setBalance] = useState(() => {
     const saved = localStorage.getItem("userBalance");
-    return saved ? parseFloat(saved) : 10000; // initial default balance
+    return saved ? parseFloat(saved) : 10000; 
   });
   const updateBalance = (newBalance) => {
     setBalance(newBalance);

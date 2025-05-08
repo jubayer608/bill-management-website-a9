@@ -1,5 +1,7 @@
 import React, { use } from 'react';
-import { motion } from 'framer-motion';
+import { motion } from "motion/react"
+
+
 const newsPromise = fetch("/news.json").then(res=>res.json())
 
 const fadeIn = {

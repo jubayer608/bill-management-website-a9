@@ -1,6 +1,6 @@
 import React, { use } from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
-import { motion } from 'framer-motion';
+import { motion } from "motion/react"
  const dataPromise = fetch("/data.json").then(res=>res.json())
 
 const fadeIn = {
