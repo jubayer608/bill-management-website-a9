@@ -12,7 +12,7 @@ const Navbar = () => {
         toast.success("Logout successfully");
       })
       .catch((error) => {
-        console.log(error);
+        toast.error(error);
       });
   };
 
